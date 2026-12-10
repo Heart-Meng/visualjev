@@ -2,6 +2,10 @@
 
 VisualJevBench is a benchmark for evaluating adversarial robustness and visual reasoning in vision-language models.
 
+- Paper: https://arxiv.org/abs/2611.25435v1
+- Dataset: https://huggingface.co/datasets/yeqizeng/Bench_v1
+- Code: https://github.com/Heart-Meng/visualjev
+
 This repository contains a lightweight static website. It requires no npm dependencies, build tools, backend, or API key. All paths are relative and work with the GitHub Pages project path `/visualjev/`.
 
 ## Deployment
